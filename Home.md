@@ -2,7 +2,7 @@ According to this ICP, I have learnt a lot of tags like  various HTML tags, CSS 
 
 Following are the tasks that I have done in this ICP2 
 
-HTML Task
+# HTML Task
 
 I have Created an HTML document named "index.html".The Web page has different HTML classes that are specified in ICP2 
 
@@ -10,7 +10,7 @@ As a part of this task, I have created HTML file and in a same file various exam
 
 Code snippets:
 
-Index.html
+## Index.html
 
 Initially I used Headings, paragraph, em tag, div elements  in the below screen shot
 
@@ -24,7 +24,7 @@ finally we used the video and hyperlinks tags below.
 
 ![](https://github.com/manivari1/web_mobile/blob/19b8abe68b5053242a6abb71bd8150cec115c855/ICP2/Documentation/index3.png)
 
-OUTPUT :
+## OUTPUT :
 
 Output for the Headings, paragraph and ordered list 
 
@@ -44,9 +44,10 @@ output for video and hyperlinks
 
 
 
-CSS task:
+## CSS task:
 
-TASK 1:
+## TASK 1:
+
 Added the notifications icon and MY image in the corner of the page and also I added the recently opened tabs below the search bars of Google.
 
 To do this task, I have used the in-class source code as a base code and then added the notifications icon and my image to the code.
@@ -55,11 +56,30 @@ To do this task, I have used the in-class source code as a base code and then ad
 
 To have a recently opened tabs, I have used a css file where I have created css file which is used for the stylings and the HTML page consists of the code which is executable
 
-![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/google1.png)
+![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/google2.png)
 
-![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/google1.png)
+![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/google3.png)
 
 below is the CSS code for this google code
 
+![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/css11.png)
 
 
+## Output :
+
+![](https://github.com/manivari1/web_mobile/blob/518d632a69aabc947145abe47efd7b10b3c6324e/ICP2/Source/OutputG.png)
+
+
+## Task 2: To Create a 'cube-shaped color grid' using div elements below
+
+Using the same CSS file which have been designed for the above task, I have written a separate HTML file for displaying the grid colours
+
+![](https://github.com/manivari1/web_mobile/blob/518d632a69aabc947145abe47efd7b10b3c6324e/ICP2/Documentation/grid1.png)
+
+![](https://github.com/manivari1/web_mobile/blob/518d632a69aabc947145abe47efd7b10b3c6324e/ICP2/Documentation/grid2.png)
+
+
+
+## CSS file
+
+![](https://github.com/manivari1/web_mobile/blob/518d632a69aabc947145abe47efd7b10b3c6324e/ICP2/Documentation/output00.png)
