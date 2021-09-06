@@ -3,6 +3,8 @@ welcome to ICP2
 Maniraj Vari,
 16321350,
 
+video link: https://drive.google.com/file/d/1S3VnWp-bES3dYqKnv5xQL0wQ87s91pDi/view?usp=sharing
+
 In this ICP, I have learnt a lot of tags like  various HTML tags, CSS file and how to write the CSS file with the HTML file.
 
 Following are the tasks that I have done in this ICP2 
