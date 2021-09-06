@@ -1,4 +1,8 @@
-According to this ICP, I have learnt a lot of tags like  various HTML tags, CSS file and how to write the CSS file with the HTML file.
+welcome to ICP2
+Maniraj Vari,
+16321350,
+
+In this ICP, I have learnt a lot of tags like  various HTML tags, CSS file and how to write the CSS file with the HTML file.
 
 Following are the tasks that I have done in this ICP2 
 
@@ -76,10 +80,10 @@ Using the same CSS file which have been designed for the above task, I have writ
 
 ![](https://github.com/manivari1/web_mobile/blob/518d632a69aabc947145abe47efd7b10b3c6324e/ICP2/Documentation/grid1.png)
 
+## CSS file
+
 ![](https://github.com/manivari1/web_mobile/blob/518d632a69aabc947145abe47efd7b10b3c6324e/ICP2/Documentation/grid2.png)
 
-
-
-## CSS file
+## Output:
 
 ![](https://github.com/manivari1/web_mobile/blob/518d632a69aabc947145abe47efd7b10b3c6324e/ICP2/Documentation/output00.png)
