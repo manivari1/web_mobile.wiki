@@ -44,3 +44,22 @@ output for video and hyperlinks
 
 
 
+CSS task:
+
+TASK 1:
+Added the notifications icon and MY image in the corner of the page and also I added the recently opened tabs below the search bars of Google.
+
+To do this task, I have used the in-class source code as a base code and then added the notifications icon and my image to the code.
+
+![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/google1.png)
+
+To have a recently opened tabs, I have used a css file where I have created css file which is used for the stylings and the HTML page consists of the code which is executable
+
+![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/google1.png)
+
+![](https://github.com/manivari1/web_mobile/blob/4e2c9234bb9b540406c4e788257a71bcd0ec2a31/ICP2/Documentation/google1.png)
+
+below is the CSS code for this google code
+
+
+
