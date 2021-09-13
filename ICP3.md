@@ -1,6 +1,10 @@
+WELCOME TO ICP3
+
 NAME : Maniraj Vari,
 
-EMAIL : mv3fd@umsystem.edu
+ID : 16321350,
+
+EMAIL : mv3fd@umsystem.edu 
 
 Goals:
 
