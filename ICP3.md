@@ -1,0 +1,37 @@
+
+Goals:
+
+The goal of this ICP is to learn and understand Bootstrap's basics, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web Design), and some JavaScript.
+
+The tasks given under this ICP are as follows.
+
+1.Rock-Paper-Scissors
+
+This task is to design a Rock Paper Scissors game. Here,the user selects their choice and then computer chooses its choice(by using random number generator function) resulting the winner
+
+This task requires a HTML, CSS, JavaScript. Below are code snippets,
+
+HTML code
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/Html1.png)
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/js1.png)
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/CSS1.png)
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/START.png)
+
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/YOU.png)
+
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/DRAW.png)
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/COM.png)
+
