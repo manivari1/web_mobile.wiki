@@ -1,3 +1,5 @@
+NAME : Maniraj Vari
+EMAIL : mv3fd@umsystem.edu
 
 Goals:
 
