@@ -18,12 +18,12 @@ HTML code
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/Html1.png)
 
-This is the CSS file screenshot, this is used to style the RockPaperScissor HTML file 
-
+This is the CSS file screenshot, This CSS file is used to style the RockPaperScissor.html file By using the the tags like background-color, border-radius, margin, width, height, text-align, padding etc
 
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/CSS1.png)
 
+The below screenshot is a javascript file that helps the RockPaperScissor.html to run the game and display the count of the player and computer. In this javascript file we used if-else if, function, var etc to help the game.
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/js1.png)
 
