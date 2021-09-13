@@ -45,7 +45,7 @@ Here also the same process runs in backend, Here I choose Rock and same as the c
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/DRAW.png)
 
-Here i choose the paper but the computer choose Rock so I won this time.
+Here I choose the paper but the computer choose Rock so I won this time.
 
  You can see that we do programmed to have the score board that calculates the score of the user as YOU and computer as CPU below the buttons 
 
@@ -55,17 +55,24 @@ Here i choose the paper but the computer choose Rock so I won this time.
 
 TASK 2:
 
+This task is to design a mockup page.
+
+To do this task, we are using a Responsive Web design which is discussed in the class. Initially, the images are resized and placed in the respective folders.
+
+1: Added the respective links for Responsive Web design
+
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/HTML2.png)
 
 
+2: Changed the Name and designation in the necessary fields.
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/CSS2.png)
 
-
+3: Added the images necessary
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/1.png)
 
-
+4: Made changes to featured work
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/2.png)
