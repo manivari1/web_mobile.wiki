@@ -1,4 +1,5 @@
-NAME : Maniraj Vari
+NAME : Maniraj Vari,
+
 EMAIL : mv3fd@umsystem.edu
 
 Goals:
@@ -37,3 +38,19 @@ HTML code
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/COM.png)
 
+TASK 2:
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/HTML2.png)
+
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/CSS2.png)
+
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/1.png)
+
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/2.png)
