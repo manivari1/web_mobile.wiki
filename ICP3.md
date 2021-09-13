@@ -59,20 +59,22 @@ This task is to design a mockup page.
 
 To do this task, we are using a Responsive Web design which is discussed in the class. Initially, the images are resized and placed in the respective folders.
 
-1: Added the respective links for Responsive Web design
+1: Added the respective links for Responsive Web design and I gave them the link as '#' so that this will reflect as the link but that does not divert to any page.
+
+This screenshot is the input.html file that indicates all the code and in this I also used bootstrap links so that this can be rezied when we minimized
 
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/HTML2.png)
 
 
-2: Changed the Name and designation in the necessary fields.
+2: Changed the Name and designation in the necessary fields. and the below screenshot is the css file that used to style the input.html file in this CSS I used properties like bgcolor, border, border-width, color etc to style my html file.
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/CSS2.png)
 
-3: Added the images necessary
+3: Added the images necessary that we can see in this screenshot below, we can also see the links below this images that are related to the ICPS but not given the diversion as I used href='#'
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/1.png)
 
-4: Made changes to featured work
+4: Made changes to featured work and now we can minimise and see that the images are resized as we have minimised. This below screenshot shows us the minimized tab with resied images
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/2.png)
