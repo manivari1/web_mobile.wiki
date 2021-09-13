@@ -31,20 +31,27 @@ The below screenshot is a javascript file that helps the RockPaperScissor.html t
 
 In the HTML, web content has been created for the user to choose the options. Below are snapshots
 
+This screenshot is the initial phase of the game when a user opens the program then this page will be displayed and It says press any button to play when you press a button then the game starts 
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/COM.png)
+
+Now when you press a button in between rock, paper, scissor then that runs the javascript code in back end and then shows the computers gestures, Here you can see I clicked on the Rock but computer choose paper so computer WON I lost. 
 
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/START.png)
 
 
+Here also the same process runs in backend, Here I choose Rock and same as the computer, So this game is Draw.
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/DRAW.png)
+
+Here i choose the paper but the computer choose Rock so I won this time.
+
+ You can see that we do programmed to have the score board that calculates the score of the user as YOU and computer as CPU below the buttons 
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/YOU.png)
 
 
-
-![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/DRAW.png)
-
-
-![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/COM.png)
 
 TASK 2:
 
