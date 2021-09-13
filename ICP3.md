@@ -18,11 +18,19 @@ HTML code
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/Html1.png)
 
+This is the CSS file screenshot, this is used to style the RockPaperScissor HTML file 
+
+
+
+![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/CSS1.png)
+
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/js1.png)
 
 
-![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/CSS1.png)
+
+In the HTML, web content has been created for the user to choose the options. Below are snapshots
+
 
 
 ![](https://github.com/manivari1/web_mobile/blob/cf6c916de5e011f5de0829b4ee719508438d8b47/icp3/Documentation/START.png)
