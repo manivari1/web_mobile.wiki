@@ -6,6 +6,8 @@ ID : 16321350,
 
 EMAIL : mv3fd@umsystem.edu 
 
+Video Link : https://youtu.be/v8Cm6f07Wzo
+
 Goals:
 
 The goal of this ICP is to learn and understand Bootstrap's basics, especially the Grid Layout in Bootstrap, the fundamentals of RWD (Responsive Web Design), and some JavaScript.
