@@ -8,9 +8,11 @@ The goal of this ICP is to learn and understand Bootstrap's basics, especially t
 
 The tasks given under this ICP are as follows.
 
+TASK 1 :
+
 1.Rock-Paper-Scissors
 
-This task is to design a Rock Paper Scissors game. Here,the user selects their choice and then computer chooses its choice(by using random number generator function) resulting the winner
+This task is to design a Rock Paper Scissors game. Here, the user selects their choice and then computer chooses its choice(by using random number generator function) resulting the winner
 
 This task requires a HTML, CSS, JavaScript. Below are code snippets,
 
